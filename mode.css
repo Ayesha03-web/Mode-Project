@@ -1,0 +1,39 @@
+* {
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    text-align: center;
+}
+.light {
+    background-color: white;
+    
+
+}
+.dark {
+    background-color: black;
+    
+}
+
+
+h1 {
+    
+    color: red;
+    text-align: center;
+    display: inline;
+    
+}
+.btn {
+    display: flex;
+    justify-content: center;
+}
+#mode-btn {
+    
+    background-color: green;
+    color: white;
+    height: 5rem;
+    width: 15rem;
+    margin-top: 5rem;;
+    border-radius: 10px;
+    font-size: 1.5rem;
+
+}
